@@ -12,8 +12,6 @@ jobs:
     uses: HMLabs-Gaming/release-workflows/.github/workflows/release-artifacts.yml@main
     with:
       project-slug: better-ping-display-reforged
-      modrinth-project-id: LXX9isYh
-      curseforge-project-id: "1745603"
       java-version: "25"
       build-command: "bash ./gradlew --no-daemon build"
       artifacts-json: '[{"path":"build/libs/better-ping-display-reforged-{version}.jar","loader":"fabric"}]'

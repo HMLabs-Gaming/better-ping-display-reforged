@@ -26,17 +26,20 @@ public abstract class PlayerListHudMixin {
 	private Minecraft minecraft;
 
 	/**
-	 * Increases the slot-width constant in {@link PlayerTabOverlay#extractContents} to fit the ping text.
+	 * Increases the int constant {@code 13} in the {@link PlayerTabOverlay#extractRenderState} method by
+	 * {@value #PLAYER_SLOT_EXTRA_WIDTH}. This constant is used to define the width of the "slots" in the player list.
+	 * In order to fit the ping text, this needs to be increased.
 	 */
-	@ModifyConstant(method = "extractContents", constant = @Constant(intValue = 13))
+	@ModifyConstant(method = "extractRenderState", constant = @Constant(intValue = 13))
 	private int modifySlotWidthConstant(int original) {
 		return original + PLAYER_SLOT_EXTRA_WIDTH;
 	}
 
 	/**
-	 * Replaces the ping icon in {@link PlayerTabOverlay#extractContents} with the text display.
+	 * Redirects the call to {@code extractPingIcon} in {@link PlayerTabOverlay#extractRenderState} to instead call
+	 * {@link CustomPlayerListHud#renderPingDisplay}.
 	 */
-	@Redirect(method = "extractContents",
+	@Redirect(method = "extractRenderState",
 			at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/components/PlayerTabOverlay;extractPingIcon(Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIILnet/minecraft/client/multiplayer/PlayerInfo;)V"))
 	private void redirectRenderLatencyIconCall(
 			PlayerTabOverlay instance, GuiGraphicsExtractor context, int width, int x, int y, @NotNull PlayerInfo entry) {
