@@ -1,7 +1,5 @@
 package com.vladmarica.betterpingdisplay.hud;
 
-import net.minecraft.util.Mth;
-
 public final class PingColors {
   public static final int PING_START = 0;
   public static final int PING_MID = 150;
@@ -38,7 +36,7 @@ public final class PingColors {
 
   private static float computeOffset(int start, int end, int value) {
     float offset =  (value - start) / (float) ( end - start);
-    return Mth.clamp(offset, 0.0F, 1.0F);
+    return Math.clamp(offset, 0.0F, 1.0F);
   }
 
   private PingColors() {}
