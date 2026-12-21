@@ -9,15 +9,15 @@ This project continues the original [Better Ping Display [Fabric]](https://githu
 
 ## Compatibility
 
-- Minecraft Java Edition **26.4**
+- Minecraft Java Edition **26.4.1**
 - Fabric Loader **0.20.0 or newer**
 
-This branch targets Minecraft 26.4 only.
+This branch targets Minecraft 26.4.1 only.
 
 ## Installation
 
-1. Install Fabric Loader for Minecraft 26.4.
-2. Download the Better Ping Display Reforged 26.4 jar from this repository's Releases.
+1. Install Fabric Loader for Minecraft 26.4.1.
+2. Download the Better Ping Display Reforged 26.4.1 jar from this repository's Releases.
 3. Put the jar in your Minecraft `mods` folder and launch the Fabric profile.
 
 Mod Menu and YetAnotherConfigLib (YACL) are optional. Install compatible versions of both to open the in-game settings screen from Mod Menu. Without them, the mod uses the values in `config/betterpingdisplay.json`.
