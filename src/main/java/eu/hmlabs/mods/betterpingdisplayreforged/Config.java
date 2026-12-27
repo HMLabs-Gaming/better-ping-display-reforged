@@ -1,4 +1,4 @@
-package com.vladmarica.betterpingdisplay;
+package eu.hmlabs.mods.betterpingdisplayreforged;
 
 import com.google.gson.*;
 import com.google.gson.annotations.Expose;

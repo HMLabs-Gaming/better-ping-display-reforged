@@ -1,4 +1,4 @@
-package com.vladmarica.betterpingdisplay.hud;
+package eu.hmlabs.mods.betterpingdisplayreforged.hud;
 
 public final class PingColors {
   public static final int PING_START = 0;

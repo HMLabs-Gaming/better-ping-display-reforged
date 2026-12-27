@@ -1,4 +1,4 @@
-package com.vladmarica.betterpingdisplay;
+package eu.hmlabs.mods.betterpingdisplayreforged;
 
 import java.io.File;
 import java.io.IOException;

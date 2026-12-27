@@ -1,7 +1,7 @@
-package com.vladmarica.betterpingdisplay.hud;
+package eu.hmlabs.mods.betterpingdisplayreforged.hud;
 
-import static com.vladmarica.betterpingdisplay.hud.PingColors.COLOR_MID;
-import static com.vladmarica.betterpingdisplay.hud.PingColors.COLOR_START;
+import static eu.hmlabs.mods.betterpingdisplayreforged.hud.PingColors.COLOR_MID;
+import static eu.hmlabs.mods.betterpingdisplayreforged.hud.PingColors.COLOR_START;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertThrows;
 

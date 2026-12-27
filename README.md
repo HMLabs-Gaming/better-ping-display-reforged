@@ -35,6 +35,6 @@ The config file is `config/betterpingdisplay.json` and has these options:
 
 ## Credits and license
 
-This project is based on [Better Ping Display [Fabric]](https://github.com/vladmarica/better-ping-display-fabric), originally created by Vlad Marica. Original package names and the original copyright notice are retained. The project remains under the original MIT License; see [LICENSE](LICENSE).
+This project is based on [Better Ping Display [Fabric]](https://github.com/vladmarica/better-ping-display-fabric), originally created by Vlad Marica. The Java packages now use eu.hmlabs.mods.betterpingdisplayreforged. The original copyright notice is retained. The project remains under the original MIT License; see [LICENSE](LICENSE).
 
 Repository: [henrymmey/better-ping-display-reforged](https://github.com/henrymmey/better-ping-display-reforged)

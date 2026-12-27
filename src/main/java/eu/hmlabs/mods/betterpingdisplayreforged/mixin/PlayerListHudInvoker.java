@@ -1,4 +1,4 @@
-package com.vladmarica.betterpingdisplay.mixin;
+package eu.hmlabs.mods.betterpingdisplayreforged.mixin;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.PlayerTabOverlay;

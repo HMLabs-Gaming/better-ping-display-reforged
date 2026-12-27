@@ -1,4 +1,4 @@
-package com.vladmarica.betterpingdisplay.hud;
+package eu.hmlabs.mods.betterpingdisplayreforged.hud;
 
 import com.google.common.annotations.VisibleForTesting;
 

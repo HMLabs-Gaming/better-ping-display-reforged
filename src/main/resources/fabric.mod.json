@@ -18,8 +18,8 @@
 
   "environment": "client",
   "entrypoints": {
-    "main": ["com.vladmarica.betterpingdisplay.BetterPingDisplayMod"],
-    "modmenu": ["com.vladmarica.betterpingdisplay.integ.ModMenuIntegration"]
+    "main": ["eu.hmlabs.mods.betterpingdisplayreforged.BetterPingDisplayMod"],
+    "modmenu": ["eu.hmlabs.mods.betterpingdisplayreforged.integ.ModMenuIntegration"]
   },
   "mixins": ["betterpingdisplay.mixins.json"],
 

@@ -1,8 +1,8 @@
-package com.vladmarica.betterpingdisplay.integ;
+package eu.hmlabs.mods.betterpingdisplayreforged.integ;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
-import com.vladmarica.betterpingdisplay.BetterPingDisplayMod;
-import com.vladmarica.betterpingdisplay.Config;
+import eu.hmlabs.mods.betterpingdisplayreforged.BetterPingDisplayMod;
+import eu.hmlabs.mods.betterpingdisplayreforged.Config;
 import dev.isxander.yacl3.api.*;
 import dev.isxander.yacl3.api.controller.BooleanControllerBuilder;
 import dev.isxander.yacl3.api.controller.ColorControllerBuilder;
@@ -13,7 +13,7 @@ import net.minecraft.network.chat.Component;
 import java.awt.Color;
 import java.io.IOException;
 
-import static com.vladmarica.betterpingdisplay.BetterPingDisplayMod.LOGGER;
+import static eu.hmlabs.mods.betterpingdisplayreforged.BetterPingDisplayMod.LOGGER;
 
 public class YaclConfigScreenFactory implements ConfigScreenFactory<Screen> {
 

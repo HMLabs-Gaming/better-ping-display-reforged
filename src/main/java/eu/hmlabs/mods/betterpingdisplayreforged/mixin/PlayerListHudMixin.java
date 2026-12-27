@@ -1,6 +1,6 @@
-package com.vladmarica.betterpingdisplay.mixin;
+package eu.hmlabs.mods.betterpingdisplayreforged.mixin;
 
-import com.vladmarica.betterpingdisplay.hud.CustomPlayerListHud;
+import eu.hmlabs.mods.betterpingdisplayreforged.hud.CustomPlayerListHud;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.PlayerTabOverlay;
